@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; cd \"A:\\\\Users\\\\Terrence\\\\Desktop\\\\Discipline Wellness Website\"; node --version; npm --version)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git init *)",
+      "Bash(gh auth *)",
+      "PowerShell(git config --global user.name)",
+      "PowerShell(git config --global user.email)",
+      "PowerShell(git config --global credential.helper)"
+    ]
+  }
+}

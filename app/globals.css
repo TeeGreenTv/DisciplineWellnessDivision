@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --discipline-black: #0A0A0A;
+    --discipline-white: #FFFFFF;
+    --discipline-cream: #F5F1EA;
+    --discipline-sage: #8B9D83;
+    --discipline-gold: #C9A961;
+    --discipline-rose: #D4A5A5;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #0A0A0A;
+    font-family: var(--font-poppins), sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #C9A961;
+    color: #0A0A0A;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .discipline-divider {
+    @apply w-12 h-px bg-discipline-gold;
+  }
+
+  .section-label {
+    @apply text-xs tracking-[0.3em] uppercase font-medium text-discipline-sage;
+  }
+}
